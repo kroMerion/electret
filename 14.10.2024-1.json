@@ -1,0 +1,25 @@
+{
+    "name": "Christine Johnston",
+    "age": 96,
+    "address": {
+        "street": "Warren Key",
+        "city": "Port Stacie",
+        "state": "Maryland",
+        "zip": "27535"
+    },
+    "contact": {
+        "phone": "658.780.8304",
+        "servicePhone": "800314363"
+    },
+    "birthday": "1929-23-10",
+    "ip": "206.14.25.41",
+    "foo": "bar",
+    "profile": {
+        "about": "President whole theory rock none affect local boy. Deal movement need.",
+        "bio": "With leave population chair. My draw impact. Important realize girl.\nHand third must source center bill. Table source body cup until. Environmental identify change affect event."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
