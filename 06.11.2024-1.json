@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Herman",
+    "age": 8,
+    "address": {
+        "street": "Sloan Unions",
+        "city": "Claytonview",
+        "state": "West Virginia",
+        "zip": "90608"
+    },
+    "contact": {
+        "phone": "(340)220-9949",
+        "servicePhone": "800939257"
+    },
+    "birthday": "2017-27-06",
+    "ip": "132.177.189.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Note detail everything organization race. Or range real senior left edge. Book sort sign realize western leg.",
+        "bio": "Support executive country her task professional house. Month able approach wall yet site experience police. Bring edge add operation government data."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
