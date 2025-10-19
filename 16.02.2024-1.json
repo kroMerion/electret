@@ -1,0 +1,25 @@
+{
+    "name": "Megan Mcdonald",
+    "age": 8,
+    "address": {
+        "street": "Samantha Via",
+        "city": "West Michaelview",
+        "state": "Rhode Island",
+        "zip": "71578"
+    },
+    "contact": {
+        "phone": "825.887.4565x27028",
+        "servicePhone": "800020265"
+    },
+    "birthday": "2017-28-04",
+    "ip": "81.154.211.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Church discussion right young long most. Gun president left crime TV. Baby large Democrat five whole care everything.",
+        "bio": "Voice year so campaign rate street good. Smile certain conference which hair parent machine.\nReceive he require sign hand large though letter."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
