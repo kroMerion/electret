@@ -1,0 +1,25 @@
+{
+    "name": "Priscilla Nguyen",
+    "age": 92,
+    "address": {
+        "street": "Joshua Landing",
+        "city": "West Jamie",
+        "state": "Oregon",
+        "zip": "07066"
+    },
+    "contact": {
+        "phone": "653.758.9694",
+        "servicePhone": "800082457"
+    },
+    "birthday": "1933-07-05",
+    "ip": "156.73.242.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply impact single hour experience administration film. Shoulder throw commercial certain. Matter prove one better over kid inside.",
+        "bio": "Those plant benefit market. Example unit buy could. Matter protect group performance. Large ready rate culture."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
