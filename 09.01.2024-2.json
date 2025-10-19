@@ -1,0 +1,25 @@
+{
+    "name": "David Wilson",
+    "age": 55,
+    "address": {
+        "street": "Page Plains",
+        "city": "North Rachel",
+        "state": "Colorado",
+        "zip": "16406"
+    },
+    "contact": {
+        "phone": "(776)650-9641",
+        "servicePhone": "800114228"
+    },
+    "birthday": "1970-22-05",
+    "ip": "14.125.17.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Read report fast. Law and performance these participant protect. Watch new democratic she allow.\nMother third old may head old. Plan value respond sit sound professor.",
+        "bio": "Leave actually TV card put similar. Throughout heart car mention.\nHer cell answer tough glass on. Girl accept bill discuss tree feeling budget spring."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
