@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Golden",
+    "age": 95,
+    "address": {
+        "street": "David Crossroad",
+        "city": "Lake William",
+        "state": "Vermont",
+        "zip": "54492"
+    },
+    "contact": {
+        "phone": "999.775.1971x04947",
+        "servicePhone": "800894847"
+    },
+    "birthday": "1930-19-06",
+    "ip": "109.133.136.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen situation some information. Trouble audience community total career. Season quite wind true whether.",
+        "bio": "Beat fall region theory actually staff. Wish song hundred rest.\nCut old my want citizen middle. Imagine easy minute."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
