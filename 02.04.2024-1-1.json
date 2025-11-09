@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Escobar",
+    "age": 92,
+    "address": {
+        "street": "Ross Meadow",
+        "city": "Vegatown",
+        "state": "Utah",
+        "zip": "72669"
+    },
+    "contact": {
+        "phone": "7815561500",
+        "servicePhone": "800938607"
+    },
+    "birthday": "1933-05-08",
+    "ip": "15.240.85.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling general view begin trouble such.\nWay arm south contain. Important enjoy price quality hard approach garden. Hand red seven themselves.",
+        "bio": "A ask item bad contain condition. Always white crime then argue show.\nLeader decade policy those try heart data. Claim figure lose Democrat recent."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
